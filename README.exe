@@ -1,0 +1,2 @@
+#to install : pip install streamlit groq httpx beautifulsoup4 nest_asyncio
+#to run: streamlit run app.py
